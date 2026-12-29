@@ -35,3 +35,23 @@ export const PLANETS = [
     summary:
       'Mercury is the smallest planet and the closest to the Sun. Its cratered surface endures the most extreme temperature swings in the solar system.',
   },
+  {
+    id: 'venus',
+    name: 'Venus',
+    category: 'Terrestrial Planet',
+    accentColor: '#e8c36a',
+    radius: 0.72,
+    orbitRadius: 8.6,
+    orbitSpeed: 0.72,
+    rotationSpeed: -0.18,
+    axialTilt: 3.09,
+    initialAngle: 1.3,
+    diameter: '12,104 km',
+    distanceFromSun: '108.2 million km',
+    orbitalPeriod: '225 Earth days',
+    dayLength: '243 Earth days',
+    moonsCount: 0,
+    surfaceTemp: '~465°C',
+    summary:
+      'Venus is wrapped in thick sulfuric clouds and a runaway greenhouse atmosphere, making it hotter than Mercury despite being farther from the Sun.',
+  },
