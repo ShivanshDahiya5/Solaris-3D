@@ -199,3 +199,9 @@ export const MOON = {
   summary:
     'Earth’s Moon is the fifth-largest natural satellite in the solar system. Its gravitational pull drives Earth’s tides and stabilizes our planet’s axial tilt.',
 };
+
+export const ALL_BODIES = [SUN, ...PLANETS, MOON];
+
+export function getBodyById(id) {
+  return ALL_BODIES.find((b) => b.id === id) || null;
+}
