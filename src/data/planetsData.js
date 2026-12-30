@@ -95,3 +95,23 @@ export const PLANETS = [
     summary:
       'Mars is a cold desert world with ancient river valleys, polar ice caps, and the tallest volcano in the solar system, Olympus Mons.',
   },
+  {
+    id: 'jupiter',
+    name: 'Jupiter',
+    category: 'Gas Giant',
+    accentColor: '#e2b07a',
+    radius: 1.85,
+    orbitRadius: 19.5,
+    orbitSpeed: 0.28,
+    rotationSpeed: 1.4,
+    axialTilt: 0.05,
+    initialAngle: 4.1,
+    diameter: '142,984 km',
+    distanceFromSun: '778.5 million km',
+    orbitalPeriod: '11.86 Earth years',
+    dayLength: '9.9 hours',
+    moonsCount: 95,
+    surfaceTemp: '~ -110°C (cloud tops)',
+    summary:
+      'Jupiter is the largest planet, a massive gas giant with swirling cloud bands and the Great Red Spot—a storm larger than Earth.',
+  },
