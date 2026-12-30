@@ -178,3 +178,24 @@ export const PLANETS = [
       'Neptune is the most distant planet, a deep-blue ice giant with supersonic winds—the fastest sustained winds recorded in the solar system.',
   },
 ];
+
+export const MOON = {
+  id: 'moon',
+  name: 'Moon',
+  category: 'Natural Satellite',
+  accentColor: '#d7d7d7',
+  radius: 0.22,
+  orbitRadius: 1.45,
+  orbitSpeed: 2.4,
+  rotationSpeed: 0.4,
+  axialTilt: 0.09,
+  initialAngle: 0.8,
+  diameter: '3,474 km',
+  distanceFromSun: 'Orbits Earth (~384,400 km)',
+  orbitalPeriod: '27.3 Earth days',
+  dayLength: '27.3 Earth days',
+  moonsCount: 0,
+  surfaceTemp: '-173 to 127°C',
+  summary:
+    'Earth’s Moon is the fifth-largest natural satellite in the solar system. Its gravitational pull drives Earth’s tides and stabilizes our planet’s axial tilt.',
+};
