@@ -75,3 +75,23 @@ export const PLANETS = [
     summary:
       'Earth is our home world—the only known planet with liquid surface water, a life-supporting atmosphere, and a dynamic biosphere.',
   },
+  {
+    id: 'mars',
+    name: 'Mars',
+    category: 'Terrestrial Planet',
+    accentColor: '#d96c4f',
+    radius: 0.56,
+    orbitRadius: 14.2,
+    orbitSpeed: 0.48,
+    rotationSpeed: 0.85,
+    axialTilt: 0.44,
+    initialAngle: 3.1,
+    diameter: '6,792 km',
+    distanceFromSun: '227.9 million km',
+    orbitalPeriod: '687 Earth days',
+    dayLength: '24.6 hours',
+    moonsCount: 2,
+    surfaceTemp: '-125 to 20°C',
+    summary:
+      'Mars is a cold desert world with ancient river valleys, polar ice caps, and the tallest volcano in the solar system, Olympus Mons.',
+  },
