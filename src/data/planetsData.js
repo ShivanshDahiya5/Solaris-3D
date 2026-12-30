@@ -55,3 +55,23 @@ export const PLANETS = [
     summary:
       'Venus is wrapped in thick sulfuric clouds and a runaway greenhouse atmosphere, making it hotter than Mercury despite being farther from the Sun.',
   },
+  {
+    id: 'earth',
+    name: 'Earth',
+    category: 'Terrestrial Planet',
+    accentColor: '#4ea5ff',
+    radius: 0.78,
+    orbitRadius: 11.4,
+    orbitSpeed: 0.6,
+    rotationSpeed: 0.9,
+    axialTilt: 0.41,
+    initialAngle: 2.2,
+    diameter: '12,756 km',
+    distanceFromSun: '149.6 million km',
+    orbitalPeriod: '365.25 days',
+    dayLength: '24 hours',
+    moonsCount: 1,
+    surfaceTemp: '-88 to 58°C',
+    summary:
+      'Earth is our home world—the only known planet with liquid surface water, a life-supporting atmosphere, and a dynamic biosphere.',
+  },
