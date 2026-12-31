@@ -123,3 +123,16 @@ const ControlBar = memo(function ControlBar({
           <Orbit size={16} />
           <span>Orbits</span>
         </button>
+
+        <button
+          onClick={onToggleLabels}
+          className={`inline-flex items-center gap-2 rounded-xl border px-3 py-2 text-sm transition active:scale-[0.99] ${
+            labelMode === 'always'
+              ? 'border-violet-300/30 bg-violet-300/10 text-violet-100 hover:bg-violet-300/15'
+              : 'border-white/10 bg-white/5 text-slate-200 hover:bg-white/10'
+          }`}
+          title="Toggle label mode (L)"
+        >
+          <Tag size={16} />
+          <span>{labelMode === 'always' ? 'All labels' : 'Hover labels'}</span>
+        </button>
