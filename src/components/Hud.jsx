@@ -23,3 +23,15 @@ const TitleBadge = memo(function TitleBadge() {
           Scaled for visibility
         </span>
       </div>
+      <p className="mt-1.5 text-xs text-slate-300/90">
+        Interactive Solar System &amp; Orbit Simulator
+      </p>
+      <p className="mt-2 text-[11px] leading-relaxed text-slate-400">
+        <span className="text-slate-300">Hover:</span> name &nbsp;·&nbsp;
+        <span className="text-slate-300">Click:</span> follow &nbsp;·&nbsp;
+        <span className="text-slate-300">Drag:</span> orbit &nbsp;·&nbsp;
+        <span className="text-slate-300">Space:</span> pause
+      </p>
+    </div>
+  );
+});
