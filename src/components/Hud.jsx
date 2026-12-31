@@ -72,3 +72,17 @@ const SpeedControl = memo(function SpeedControl({
         aria-label="Simulation speed"
       />
       <div className="w-12 text-right text-sm tabular-nums text-slate-100">{value.toFixed(1)}x</div>
+      <button
+        onClick={() => {
+          setValue(1);
+          onTimeScaleChange(1);
+          onTimeScaleCommit(1);
+        }}
+        className="rounded-md border border-white/10 bg-white/5 px-2 py-1 text-[11px] text-slate-300 hover:bg-white/10"
+        title="Reset speed to 1x"
+      >
+        1x
+      </button>
+    </div>
+  );
+});
