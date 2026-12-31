@@ -86,3 +86,16 @@ const SpeedControl = memo(function SpeedControl({
     </div>
   );
 });
+
+const ControlBar = memo(function ControlBar({
+  paused,
+  timeScale,
+  showOrbits,
+  labelMode,
+  onTogglePause,
+  onTimeScaleChange,
+  onTimeScaleCommit,
+  onToggleOrbits,
+  onToggleLabels,
+  onResetView,
+}) {
