@@ -35,3 +35,19 @@ const TitleBadge = memo(function TitleBadge() {
     </div>
   );
 });
+
+const SpeedControl = memo(function SpeedControl({
+  initialValue,
+  onTimeScaleChange,
+  onTimeScaleCommit,
+}) {
+  const [value, setValue] = useState(initialValue);
+
+  const update = (next) => {
+    setValue(next);
+    onTimeScaleChange(next);
+  };
+
+  const commit = () => {
+    onTimeScaleCommit(value);
+  };
