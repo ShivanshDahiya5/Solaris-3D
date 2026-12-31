@@ -58,3 +58,17 @@ const SpeedControl = memo(function SpeedControl({
         <Gauge size={15} className="text-cyan-200" />
         <span className="text-xs uppercase tracking-[0.16em] text-slate-400">Speed</span>
       </div>
+      <input
+        type="range"
+        min={0.1}
+        max={5}
+        step={0.1}
+        value={value}
+        onChange={(e) => update(Number(e.target.value))}
+        onPointerUp={commit}
+        onKeyUp={commit}
+        onBlur={commit}
+        className="h-1.5 w-full cursor-pointer appearance-none rounded-full bg-white/10"
+        aria-label="Simulation speed"
+      />
+      <div className="w-12 text-right text-sm tabular-nums text-slate-100">{value.toFixed(1)}x</div>
