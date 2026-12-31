@@ -99,3 +99,14 @@ const ControlBar = memo(function ControlBar({
   onToggleLabels,
   onResetView,
 }) {
+  return (
+    <div className="pointer-events-auto w-full rounded-2xl border border-white/10 bg-slate-950/70 p-3 shadow-2xl backdrop-blur-md md:w-auto md:min-w-[420px]">
+      <div className="flex flex-wrap items-center gap-2">
+        <button
+          onClick={onTogglePause}
+          className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-100 transition hover:bg-white/10 active:scale-[0.99]"
+          title="Space"
+        >
+          {paused ? <Play size={16} className="text-emerald-300" /> : <Pause size={16} className="text-amber-300" />}
+          <span>{paused ? 'Play' : 'Pause'}</span>
+        </button>
