@@ -10,3 +10,16 @@ function Stat({ label, value }) {
     </div>
   );
 }
+
+const TitleBadge = memo(function TitleBadge() {
+  return (
+    <div className="pointer-events-auto w-fit max-w-full rounded-2xl border border-white/10 bg-slate-950/70 px-4 py-3 shadow-2xl backdrop-blur-md">
+      <div className="flex flex-wrap items-center gap-2">
+        <div className="flex items-center gap-2">
+          <span className="inline-block h-2.5 w-2.5 rounded-full bg-amber-300 shadow-[0_0_14px_rgba(253,184,19,0.95)]" />
+          <h1 className="text-lg font-semibold tracking-wide text-slate-100 sm:text-xl">Solaris 3D</h1>
+        </div>
+        <span className="rounded-full border border-cyan-300/20 bg-cyan-300/10 px-2 py-0.5 text-[10px] uppercase tracking-[0.18em] text-cyan-200">
+          Scaled for visibility
+        </span>
+      </div>
