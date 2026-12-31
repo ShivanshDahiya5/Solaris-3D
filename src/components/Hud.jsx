@@ -110,3 +110,16 @@ const ControlBar = memo(function ControlBar({
           {paused ? <Play size={16} className="text-emerald-300" /> : <Pause size={16} className="text-amber-300" />}
           <span>{paused ? 'Play' : 'Pause'}</span>
         </button>
+
+        <button
+          onClick={onToggleOrbits}
+          className={`inline-flex items-center gap-2 rounded-xl border px-3 py-2 text-sm transition active:scale-[0.99] ${
+            showOrbits
+              ? 'border-cyan-300/30 bg-cyan-300/10 text-cyan-100 hover:bg-cyan-300/15'
+              : 'border-white/10 bg-white/5 text-slate-200 hover:bg-white/10'
+          }`}
+          title="Toggle orbit rings (O)"
+        >
+          <Orbit size={16} />
+          <span>Orbits</span>
+        </button>
