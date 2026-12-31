@@ -51,3 +51,10 @@ const SpeedControl = memo(function SpeedControl({
   const commit = () => {
     onTimeScaleCommit(value);
   };
+
+  return (
+    <div className="mt-3 flex items-center gap-3 rounded-xl border border-white/5 bg-black/20 px-3 py-2.5">
+      <div className="flex items-center gap-2 text-slate-300">
+        <Gauge size={15} className="text-cyan-200" />
+        <span className="text-xs uppercase tracking-[0.16em] text-slate-400">Speed</span>
+      </div>
