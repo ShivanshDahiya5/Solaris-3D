@@ -146,3 +146,12 @@ const ControlBar = memo(function ControlBar({
           <span>Overview</span>
         </button>
       </div>
+
+      <SpeedControl
+        initialValue={timeScale}
+        onTimeScaleChange={onTimeScaleChange}
+        onTimeScaleCommit={onTimeScaleCommit}
+      />
+    </div>
+  );
+});
