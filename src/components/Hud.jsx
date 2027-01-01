@@ -187,3 +187,13 @@ const SelectedCard = memo(function SelectedCard({ selected, onResetView, onSelec
         <Stat label="Moons" value={String(selected.moonsCount)} />
         <Stat label="Surface Temp" value={selected.surfaceTemp} />
       </div>
+
+      <div className="mt-3 flex flex-wrap gap-2">
+        {selected.id === 'earth' && (
+          <button
+            onClick={() => onSelect(MOON.id)}
+            className="rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs text-slate-200 transition hover:bg-white/10"
+          >
+            Focus Moon
+          </button>
+        )}
