@@ -168,3 +168,11 @@ const SelectedCard = memo(function SelectedCard({ selected, onResetView, onSelec
             />
             <h2 className="text-xl font-semibold tracking-wide text-slate-100">{selected.name}</h2>
           </div>
+          <div className="mt-1 inline-flex rounded-full border border-white/10 bg-white/5 px-2 py-0.5 text-[10px] uppercase tracking-[0.16em] text-slate-300">
+            {selected.category}
+          </div>
+        </div>
+        <div className="rounded-lg border border-white/10 bg-white/5 p-2 text-slate-300">
+          <Info size={16} />
+        </div>
+      </div>
