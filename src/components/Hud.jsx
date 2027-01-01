@@ -221,3 +221,14 @@ const IdleHint = memo(function IdleHint({ hovered }) {
     <div className="hidden rounded-2xl border border-white/10 bg-slate-950/55 px-4 py-3 text-xs text-slate-300 shadow-2xl backdrop-blur-md sm:block">
       <div className="flex items-center gap-2">
         <span className="inline-block h-1.5 w-1.5 rounded-full bg-cyan-300" />
+        <span>
+          {hovered ? (
+            <>Hovering <span className="text-slate-100 font-medium">{hovered.name}</span> — click to focus.</>
+          ) : (
+            <>Click a planet to focus and see details. Press <span className="text-slate-100">R</span> to reset.</>
+          )}
+        </span>
+      </div>
+    </div>
+  );
+});
