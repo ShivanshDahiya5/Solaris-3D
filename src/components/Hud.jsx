@@ -215,3 +215,9 @@ const SelectedCard = memo(function SelectedCard({ selected, onResetView, onSelec
     </div>
   );
 });
+
+const IdleHint = memo(function IdleHint({ hovered }) {
+  return (
+    <div className="hidden rounded-2xl border border-white/10 bg-slate-950/55 px-4 py-3 text-xs text-slate-300 shadow-2xl backdrop-blur-md sm:block">
+      <div className="flex items-center gap-2">
+        <span className="inline-block h-1.5 w-1.5 rounded-full bg-cyan-300" />
