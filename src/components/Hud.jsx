@@ -197,3 +197,11 @@ const SelectedCard = memo(function SelectedCard({ selected, onResetView, onSelec
             Focus Moon
           </button>
         )}
+        {selected.id === 'moon' && (
+          <button
+            onClick={() => onSelect('earth')}
+            className="rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs text-slate-200 transition hover:bg-white/10"
+          >
+            Focus Earth
+          </button>
+        )}
