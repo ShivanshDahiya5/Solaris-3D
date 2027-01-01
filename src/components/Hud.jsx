@@ -176,3 +176,14 @@ const SelectedCard = memo(function SelectedCard({ selected, onResetView, onSelec
           <Info size={16} />
         </div>
       </div>
+
+      <p className="mt-3 text-sm leading-relaxed text-slate-300">{selected.summary}</p>
+
+      <div className="mt-3 grid grid-cols-2 gap-2">
+        <Stat label="Diameter" value={selected.diameter} />
+        <Stat label="Distance" value={selected.distanceFromSun} />
+        <Stat label="Orbital Period" value={selected.orbitalPeriod} />
+        <Stat label="Day Length" value={selected.dayLength} />
+        <Stat label="Moons" value={String(selected.moonsCount)} />
+        <Stat label="Surface Temp" value={selected.surfaceTemp} />
+      </div>
