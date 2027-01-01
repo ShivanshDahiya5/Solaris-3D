@@ -205,3 +205,13 @@ const SelectedCard = memo(function SelectedCard({ selected, onResetView, onSelec
             Focus Earth
           </button>
         )}
+        <button
+          onClick={onResetView}
+          className="ml-auto rounded-xl border border-cyan-300/20 bg-cyan-300/10 px-3 py-2 text-xs text-cyan-100 transition hover:bg-cyan-300/15"
+        >
+          Back to Overview
+        </button>
+      </div>
+    </div>
+  );
+});
