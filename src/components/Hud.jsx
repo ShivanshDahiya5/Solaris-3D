@@ -232,3 +232,12 @@ const IdleHint = memo(function IdleHint({ hovered }) {
     </div>
   );
 });
+
+const Dock = memo(function Dock({ items, selectedId, hoveredId, onSelect }) {
+  return (
+    <div className="pointer-events-auto mt-3 flex justify-center">
+      <div className="max-w-full overflow-x-auto rounded-2xl border border-white/10 bg-slate-950/70 px-2 py-2 shadow-2xl backdrop-blur-md [scrollbar-width:thin]">
+        <div className="flex min-w-max items-center gap-1.5 sm:gap-2">
+          {items.map((item) => {
+            const active = selectedId === item.id;
+            const isHover = hoveredId === item.id;
