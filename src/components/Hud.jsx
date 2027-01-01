@@ -136,3 +136,13 @@ const ControlBar = memo(function ControlBar({
           <Tag size={16} />
           <span>{labelMode === 'always' ? 'All labels' : 'Hover labels'}</span>
         </button>
+
+        <button
+          onClick={onResetView}
+          className="ml-auto inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-100 transition hover:bg-white/10 active:scale-[0.99]"
+          title="Reset view (R / Esc)"
+        >
+          <RotateCcw size={16} className="text-slate-300" />
+          <span>Overview</span>
+        </button>
+      </div>
