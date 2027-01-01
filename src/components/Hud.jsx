@@ -155,3 +155,16 @@ const ControlBar = memo(function ControlBar({
     </div>
   );
 });
+
+const SelectedCard = memo(function SelectedCard({ selected, onResetView, onSelect }) {
+  return (
+    <div className="rounded-2xl border border-white/10 bg-slate-950/75 p-4 shadow-2xl backdrop-blur-md">
+      <div className="flex items-start justify-between gap-3">
+        <div>
+          <div className="flex items-center gap-2">
+            <span
+              className="inline-block h-2.5 w-2.5 rounded-full"
+              style={{ backgroundColor: selected.accentColor, boxShadow: `0 0 12px ${selected.accentColor}` }}
+            />
+            <h2 className="text-xl font-semibold tracking-wide text-slate-100">{selected.name}</h2>
+          </div>
