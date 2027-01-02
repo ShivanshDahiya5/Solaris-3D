@@ -267,3 +267,19 @@ const Dock = memo(function Dock({ items, selectedId, hoveredId, onSelect }) {
     </div>
   );
 });
+
+export default function Hud({
+  hoveredId,
+  selectedId,
+  paused,
+  timeScale,
+  showOrbits,
+  labelMode,
+  dockItems,
+  onTogglePause,
+  onTimeScaleChange,
+  onTimeScaleCommit,
+  onToggleOrbits,
+  onToggleLabels,
+  onResetView,
+  onSelect,
