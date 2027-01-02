@@ -252,3 +252,18 @@ const Dock = memo(function Dock({ items, selectedId, hoveredId, onSelect }) {
                       ? 'border-white/20 bg-white/10 text-slate-100'
                       : 'border-white/5 bg-white/[0.03] text-slate-300 hover:border-white/15 hover:bg-white/[0.07] hover:text-slate-100'
                 }`}
+                title={`Focus ${item.name}`}
+              >
+                <span
+                  className="inline-block h-2 w-2 rounded-full"
+                  style={{ backgroundColor: item.accentColor, boxShadow: active || isHover ? `0 0 10px ${item.accentColor}` : 'none' }}
+                />
+                <span className="whitespace-nowrap">{item.name}</span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+});
