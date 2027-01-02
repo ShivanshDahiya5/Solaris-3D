@@ -289,4 +289,18 @@ export default function Hud({
 
   return (
     <div className="pointer-events-none absolute inset-0 z-10 flex flex-col justify-between p-3 sm:p-4 md:p-5">
-      <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between"></div>
+      <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
+        <TitleBadge />
+        <ControlBar
+          paused={paused}
+          timeScale={timeScale}
+          showOrbits={showOrbits}
+          labelMode={labelMode}
+          onTogglePause={onTogglePause}
+          onTimeScaleChange={onTimeScaleChange}
+          onTimeScaleCommit={onTimeScaleCommit}
+          onToggleOrbits={onToggleOrbits}
+          onToggleLabels={onToggleLabels}
+          onResetView={onResetView}
+        />
+      </div>
