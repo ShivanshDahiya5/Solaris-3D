@@ -310,3 +310,12 @@ export default function Hud({
           {selected ? (
             <SelectedCard selected={selected} onResetView={onResetView} onSelect={onSelect} />
           ) : (
+            <IdleHint hovered={hovered} />
+          )}
+        </div>
+      </div>
+
+      <Dock items={dockItems} selectedId={selectedId} hoveredId={hoveredId} onSelect={onSelect} />
+    </div>
+  );
+}
