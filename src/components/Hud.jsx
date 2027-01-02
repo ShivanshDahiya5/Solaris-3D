@@ -304,3 +304,9 @@ export default function Hud({
           onResetView={onResetView}
         />
       </div>
+
+      <div className="pointer-events-none mt-3 flex min-h-0 flex-1 items-end justify-end">
+        <div className="pointer-events-auto w-full max-w-[360px]">
+          {selected ? (
+            <SelectedCard selected={selected} onResetView={onResetView} onSelect={onSelect} />
+          ) : (
