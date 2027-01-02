@@ -241,3 +241,14 @@ const Dock = memo(function Dock({ items, selectedId, hoveredId, onSelect }) {
           {items.map((item) => {
             const active = selectedId === item.id;
             const isHover = hoveredId === item.id;
+            return (
+              <button
+                key={item.id}
+                onClick={() => onSelect(item.id)}
+                className={`group inline-flex items-center gap-2 rounded-xl border px-2.5 py-2 text-xs transition sm:px-3 sm:text-sm ${
+                  active
+                    ? 'border-cyan-300/30 bg-cyan-300/10 text-cyan-50'
+                    : isHover
+                      ? 'border-white/20 bg-white/10 text-slate-100'
+                      : 'border-white/5 bg-white/[0.03] text-slate-300 hover:border-white/15 hover:bg-white/[0.07] hover:text-slate-100'
+                }`}
