@@ -21,3 +21,16 @@ export default function OrbitRing({ radius, color = '#94a3b8', opacity = 0.18, a
 
   const finalOpacity = active ? Math.min(0.95, opacity + 0.45) : opacity;
   const finalColor = active ? color : '#8ea3bf';
+
+  return (
+    <line geometry={geometry}>
+      <lineBasicMaterial
+        color={finalColor}
+        transparent
+        opacity={finalOpacity}
+        depthWrite={false}
+        blending={THREE.NormalBlending}
+      />
+    </line>
+  );
+}
