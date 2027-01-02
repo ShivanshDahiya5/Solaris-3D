@@ -11,3 +11,10 @@ export default function OrbitRing({ radius, color = '#94a3b8', opacity = 0.18, a
     }
     return pts;
   }, [radius]);
+
+  const geometry = useMemo(() => {
+    const geo = new THREE.BufferGeometry().setFromPoints(points);
+    return geo;
+  }, [points]);
+
+  if (!show) return null;
