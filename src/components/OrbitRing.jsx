@@ -18,3 +18,6 @@ export default function OrbitRing({ radius, color = '#94a3b8', opacity = 0.18, a
   }, [points]);
 
   if (!show) return null;
+
+  const finalOpacity = active ? Math.min(0.95, opacity + 0.45) : opacity;
+  const finalColor = active ? color : '#8ea3bf';
