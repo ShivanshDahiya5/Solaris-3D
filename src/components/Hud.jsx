@@ -283,3 +283,10 @@ export default function Hud({
   onToggleLabels,
   onResetView,
   onSelect,
+}) {
+  const selected = selectedId ? getBodyById(selectedId) : null;
+  const hovered = hoveredId ? getBodyById(hoveredId) : null;
+
+  return (
+    <div className="pointer-events-none absolute inset-0 z-10 flex flex-col justify-between p-3 sm:p-4 md:p-5">
+      <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between"></div>
